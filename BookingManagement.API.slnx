@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="BookingManagement.API/BookingManagement.API.csproj" />
+  <Project Path="BookingManagement.Application/BookingManagement.Application.csproj" />
+  <Project Path="BookingManagement.Domain/BookingManagement.Domain.csproj" />
+  <Project Path="BookingManagement.Infrastructure/BookingManagement.Infrastructure.csproj" />
+</Solution>
