@@ -3,7 +3,7 @@ using Microsoft.AspNetCore.Mvc;
 
 namespace BookingManagement.API.Controllers
 {
-    [Route("api/[controller]")]
+    [Route("api/booking")]
     [ApiController]
     public class BookingController : ControllerBase
     {
